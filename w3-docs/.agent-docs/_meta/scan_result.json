@@ -1,0 +1,165 @@
+{
+    "repo_name": "chatwoot",
+    "repo_path": "B:/05-IA_APP/app.AaaS/Git-Chatwoot/chatwoot",
+    "docs_output_path": "B:/05-IA_APP/app.AaaS/Git-Chatwoot/.agent-docs",
+    "generated_on": "2026-04-16",
+    "generation_mode": "local-repository-analysis",
+    "scan_method": "manual selective read guided by repo-doc-agent skill",
+    "git": {
+        "head": "5e82f24be57cb81687aff3c1eb69b80fc016884d",
+        "last_commit_date": "2026-04-16 19:03:04 +0530",
+        "commit_count": 6031,
+        "top_contributors": [
+            {
+                "name": "Sojan Jose",
+                "commits": 847
+            },
+            {
+                "name": "Sivin Varghese",
+                "commits": 819
+            },
+            {
+                "name": "Pranav Raj S",
+                "commits": 724
+            },
+            {
+                "name": "Muhsin Keloth",
+                "commits": 514
+            },
+            {
+                "name": "Shivam Mishra",
+                "commits": 505
+            },
+            {
+                "name": "Nithin David Thomas",
+                "commits": 303
+            },
+            {
+                "name": "Tejaswini Chile",
+                "commits": 242
+            },
+            {
+                "name": "Vishnu Narayanan",
+                "commits": 235
+            },
+            {
+                "name": "Pranav",
+                "commits": 229
+            },
+            {
+                "name": "dependabot[bot]",
+                "commits": 142
+            }
+        ]
+    },
+    "repo_metrics": {
+        "files_total": 7867,
+        "primary_extensions": {
+            ".json": 2510,
+            ".rb": 2018,
+            ".vue": 1025,
+            ".js": 954,
+            ".yml": 449,
+            ".jbuilder": 333,
+            ".png": 116,
+            ".erb": 112,
+            ".svg": 43,
+            ".scss": 39,
+            ".liquid": 39,
+            ".eml": 39,
+            ".woff2": 38
+        },
+        "todo_counts_by_dir": {
+            "app": 181,
+            "spec": 69,
+            "config": 15,
+            "lib": 13,
+            "enterprise": 7,
+            "db": 2
+        },
+        "todo_counts_by_keyword": {
+            "TODO": 133,
+            "BUG": 79,
+            "DEPRECATED": 54,
+            "FIXME": 9,
+            "HACK": 7,
+            "XXX": 5
+        }
+    },
+    "stack_detected": {
+        "backend": [
+            "Ruby 3.4.4",
+            "Rails 7.1",
+            "Sidekiq",
+            "Wisper",
+            "Devise",
+            "Pundit"
+        ],
+        "frontend": [
+            "Vue 3.5",
+            "Vite 5",
+            "Pinia",
+            "Vuex",
+            "Vue Router",
+            "Tailwind CSS"
+        ],
+        "data": [
+            "PostgreSQL 16",
+            "Redis",
+            "Active Storage",
+            "pgvector",
+            "OpenSearch optional"
+        ],
+        "testing": [
+            "RSpec",
+            "Vitest",
+            "Vue Test Utils"
+        ],
+        "infra": [
+            "Docker Compose",
+            "GitHub Actions",
+            "Overmind",
+            "Foreman"
+        ]
+    },
+    "framework_hints": [
+        "rails-monolith-with-spa-dashboard",
+        "multi-tenant-customer-support-platform",
+        "enterprise-overlay",
+        "event-driven-side-effects",
+        "realtime-actioncable"
+    ],
+    "entrypoints": {
+        "backend": [
+            "config/routes.rb",
+            "Procfile.dev",
+            "app/controllers/dashboard_controller.rb"
+        ],
+        "frontend": [
+            "app/javascript/entrypoints/dashboard.js",
+            "app/javascript/entrypoints/widget.js",
+            "app/javascript/entrypoints/portal.js"
+        ],
+        "docs": [
+            "README.md",
+            "swagger/index.yml",
+            "AGENTS.md"
+        ]
+    },
+    "key_directories": [
+        "app/models",
+        "app/controllers",
+        "app/services",
+        "app/jobs",
+        "app/javascript",
+        "config",
+        "db",
+        "spec",
+        "swagger",
+        "enterprise"
+    ],
+    "notes": [
+        "Output path chosen outside the repo clone to avoid modifying the source tree.",
+        "file_index.txt is sourced from a full repository file listing generated during analysis.",
+        "Coverage is selective and documentation-oriented, not a line-by-line audit."
+    ]
